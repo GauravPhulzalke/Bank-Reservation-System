@@ -1,0 +1,16 @@
+C:\Users\phulz\source\repos\TextboxTesting\TextboxTesting\obj\Debug\TextboxTesting.csproj.AssemblyReference.cache
+C:\Users\phulz\source\repos\TextboxTesting\TextboxTesting\obj\Debug\App.g.cs
+C:\Users\phulz\source\repos\TextboxTesting\TextboxTesting\obj\Debug\TextboxTesting_MarkupCompile.cache
+C:\Users\phulz\source\repos\TextboxTesting\TextboxTesting\obj\Debug\MainWindow.g.cs
+C:\Users\phulz\source\repos\TextboxTesting\TextboxTesting\obj\Debug\TextboxTesting_MarkupCompile.lref
+C:\Users\phulz\source\repos\TextboxTesting\TextboxTesting\bin\Debug\TextboxTesting.exe.config
+C:\Users\phulz\source\repos\TextboxTesting\TextboxTesting\bin\Debug\TextboxTesting.exe
+C:\Users\phulz\source\repos\TextboxTesting\TextboxTesting\bin\Debug\TextboxTesting.pdb
+C:\Users\phulz\source\repos\TextboxTesting\TextboxTesting\obj\Debug\MainWindow.baml
+C:\Users\phulz\source\repos\TextboxTesting\TextboxTesting\obj\Debug\TextboxTesting.g.resources
+C:\Users\phulz\source\repos\TextboxTesting\TextboxTesting\obj\Debug\TextboxTesting.Properties.Resources.resources
+C:\Users\phulz\source\repos\TextboxTesting\TextboxTesting\obj\Debug\TextboxTesting.csproj.GenerateResource.cache
+C:\Users\phulz\source\repos\TextboxTesting\TextboxTesting\obj\Debug\TextboxTesting.csproj.CoreCompileInputs.cache
+C:\Users\phulz\source\repos\TextboxTesting\TextboxTesting\obj\Debug\TextboxTesting.exe
+C:\Users\phulz\source\repos\TextboxTesting\TextboxTesting\obj\Debug\TextboxTesting.pdb
+C:\Users\phulz\source\repos\TextboxTesting\TextboxTesting\obj\Debug\TextboxTesting.exe.config

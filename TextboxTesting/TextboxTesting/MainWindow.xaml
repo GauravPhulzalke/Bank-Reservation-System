@@ -1,0 +1,18 @@
+﻿<Window x:Class="TextboxTesting.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:TextboxTesting"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <TextBox x:Name="Input_Amount" HorizontalAlignment="Left" Margin="96,180,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="206"/>
+        <Button Content="Credit" HorizontalAlignment="Left" Margin="96,228,0,0" VerticalAlignment="Top" Width="91" Click="Credit_Button"/>
+        <Button Content="Balance" HorizontalAlignment="Left" Margin="227,228,0,0" VerticalAlignment="Top" Width="91" Click="Balance_Button"/>
+        <Button Content="Debit" HorizontalAlignment="Left" Margin="96,279,0,0" VerticalAlignment="Top" Width="91" Click="Debit_Button"/>
+        <Button Content="Transaction History" HorizontalAlignment="Left" Margin="227,279,0,0" VerticalAlignment="Top" Width="109" Click="History_Click"/>
+
+
+    </Grid>
+</Window>
